@@ -1,6 +1,7 @@
 # ASCENT — Scale-Complementary External State for Frozen Long-Context Language Models
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865846.svg)](https://doi.org/10.5281/zenodo.22865846)
+[![Hugging Face dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-dataset-ffd21e)](https://huggingface.co/datasets/XingjianZhangDev/ASCENT)
 
 Code, frozen configurations, per-row experimental records, and audit
 documents for the article *ASCENT: Scale-Complementary External State for
@@ -102,6 +103,9 @@ Zenodo version DOI of this release (`v1.0-array-revision-1`): `10.5281/zenodo.22
 (<https://doi.org/10.5281/zenodo.22865847>); the badge above always resolves to
 the latest archived version. Please cite the article and this repository; see
 `CITATION.cff`.
+
+The retained records behind the article's numbers are also on the Hugging Face Hub as
+[XingjianZhangDev/ASCENT](https://huggingface.co/datasets/XingjianZhangDev/ASCENT), under the same paths.
 
 ## Licences
 
